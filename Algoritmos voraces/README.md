@@ -1,4 +1,4 @@
-# Algoritmos voraces · Cambio en el cajero de un estacionamiento  14 o 20 de octubre 2026
+# Algoritmos voraces · Cambio en el cajero de un estacionamiento  20/10/26
 
 ## A. Cambio de 48 pesos con monedas de 1, 2, 5 y 10
 
