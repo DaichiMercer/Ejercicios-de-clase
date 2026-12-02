@@ -1,4 +1,4 @@
-# Programacion dinamica · Problema del cambio
+# Programacion dinamica · Problema del cambio    5/11/26
 
 El ejercicio pide entregar exactamente **6 pesos** con el menor número de monedas posible. Hay piezas ilimitadas de **1, 3 y 4 pesos**.
 
