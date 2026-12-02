@@ -1,4 +1,4 @@
-# Ejercicios de clase · Teorema maestro
+# Ejercicios de clase · Teorema maestro 5/10/2026
 
 El teorema maestro clásico estudia recurrencias de la forma T(n) = aT(n/b) + f(n). La muestra de cada ejercicio permite identificar cuántas llamadas se ejecutan, cuánto disminuye el tamaño y qué trabajo queda fuera de la recursión. Se analiza el peor caso. En matrices, n es el lado y se supone potencia de dos para mostrar la partición. Los signos + y − de los fragmentos de matrices representan operaciones elemento a elemento.
 
