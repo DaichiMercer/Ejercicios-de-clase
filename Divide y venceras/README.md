@@ -1,4 +1,4 @@
-# Ordenamiento por merge sort recursivo
+# Ordenamiento por merge sort recursivo  5/10/26
 
 Merge sort ordena una lista dividiéndola en dos mitades. Cada llamada recursiva devuelve su mitad ordenada. Después, la función fusiona ambas mitades para obtener una sola lista en orden.
 
